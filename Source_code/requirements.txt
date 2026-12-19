@@ -1,0 +1,10 @@
+streamlit
+FlagEmbedding
+qdrant-client
+networkx
+google-genai
+torch
+transformers
+numpy
+pandas
+pillow>=11.0,<12.0
